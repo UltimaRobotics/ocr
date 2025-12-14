@@ -1,0 +1,27 @@
+{
+    "websocket": {
+        "host": "127.0.0.1",
+        "port": 9000,
+        "max_connections": 10,
+        "message_size_limit": 10485760
+    },
+    "http": {
+        "host": "127.0.0.1", 
+        "port": 8081,
+        "static_files_path": "./images",
+        "max_file_size": 10485760
+    },
+    "storage": {
+        "images_directory": "./images",
+        "max_images": 1000,
+        "max_width": 1920,
+        "max_height": 1080,
+        "downscale_factor": 0.75,
+        "allowed_extensions": ["jpg", "jpeg", "png", "gif", "bmp"]
+    },
+    "logging": {
+        "level": "info",
+        "file": "./server.log",
+        "max_file_size": 1048576
+    }
+}

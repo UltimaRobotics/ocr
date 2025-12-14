@@ -1,0 +1,14 @@
+/home/fyousfi/Desktop/rizztun/ocr_engine/build/CMakeFiles/ocr_server.dir
+/home/fyousfi/Desktop/rizztun/ocr_engine/build/CMakeFiles/edit_cache.dir
+/home/fyousfi/Desktop/rizztun/ocr_engine/build/CMakeFiles/rebuild_cache.dir
+/home/fyousfi/Desktop/rizztun/ocr_engine/build/CMakeFiles/list_install_components.dir
+/home/fyousfi/Desktop/rizztun/ocr_engine/build/CMakeFiles/install.dir
+/home/fyousfi/Desktop/rizztun/ocr_engine/build/CMakeFiles/install/local.dir
+/home/fyousfi/Desktop/rizztun/ocr_engine/build/CMakeFiles/install/strip.dir
+/home/fyousfi/Desktop/rizztun/ocr_engine/build/uploader/CMakeFiles/ocr_uploader.dir
+/home/fyousfi/Desktop/rizztun/ocr_engine/build/uploader/CMakeFiles/edit_cache.dir
+/home/fyousfi/Desktop/rizztun/ocr_engine/build/uploader/CMakeFiles/rebuild_cache.dir
+/home/fyousfi/Desktop/rizztun/ocr_engine/build/uploader/CMakeFiles/list_install_components.dir
+/home/fyousfi/Desktop/rizztun/ocr_engine/build/uploader/CMakeFiles/install.dir
+/home/fyousfi/Desktop/rizztun/ocr_engine/build/uploader/CMakeFiles/install/local.dir
+/home/fyousfi/Desktop/rizztun/ocr_engine/build/uploader/CMakeFiles/install/strip.dir

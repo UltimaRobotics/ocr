@@ -1,0 +1,12 @@
+{
+    "websocket": {
+        "host": "127.0.0.1",
+        "port": 9000,
+        "max_connections": 10,
+        "message_size_limit": 10485760
+    },
+    "http": {
+        "host": "127.0.0.1",
+        "port": 8081
+    }
+}

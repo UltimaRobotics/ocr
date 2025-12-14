@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/ocr_uploader.dir/src/main.cpp.o -o ocr_uploader  /usr/lib/x86_64-linux-gnu/libboost_system.so.1.74.0 /usr/lib/x86_64-linux-gnu/libssl.so /usr/lib/x86_64-linux-gnu/libcrypto.so 

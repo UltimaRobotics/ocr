@@ -1,0 +1,329 @@
+[2025-12-14 22:54:37.879] [INFO] Starting OCR Engine Server...
+[2025-12-14 22:54:37.879] [INFO] Configuration loaded from: config.json
+[2025-12-14 22:54:37.880] [ERROR] Fatal error: Invalid argument
+[2025-12-14 22:54:49.945] [INFO] Starting OCR Engine Server...
+[2025-12-14 22:54:49.945] [INFO] Configuration loaded from: config.json
+[2025-12-14 22:54:49.945] [INFO] WebSocket server listening on 127.0.0.1:9000
+[2025-12-14 22:54:49.945] [ERROR] Fatal error: Failed to bind HTTP to port 8080: Address already in use
+[2025-12-14 22:54:57.900] [INFO] Starting OCR Engine Server...
+[2025-12-14 22:54:57.900] [INFO] Configuration loaded from: config.json
+[2025-12-14 22:54:57.900] [INFO] WebSocket server listening on 127.0.0.1:9000
+[2025-12-14 22:54:57.900] [INFO] HTTP server listening on 127.0.0.1:8081
+[2025-12-14 22:54:57.900] [INFO] Servers started on 16 threads
+[2025-12-14 22:54:57.900] [INFO] WebSocket server: 127.0.0.1:9000
+[2025-12-14 22:54:57.900] [INFO] HTTP server: 127.0.0.1:8081
+[2025-12-14 22:55:02.898] [INFO] Shutdown signal received, stopping servers...
+[2025-12-14 22:55:02.899] [INFO] OCR Engine Server stopped
+[2025-12-14 22:55:04.567] [INFO] Starting OCR Engine Server...
+[2025-12-14 22:55:04.567] [INFO] Configuration loaded from: config.json
+[2025-12-14 22:55:04.567] [INFO] WebSocket server listening on 127.0.0.1:9000
+[2025-12-14 22:55:04.567] [INFO] HTTP server listening on 127.0.0.1:8081
+[2025-12-14 22:55:04.567] [INFO] Servers started on 16 threads
+[2025-12-14 22:55:04.567] [INFO] WebSocket server: 127.0.0.1:9000
+[2025-12-14 22:55:04.567] [INFO] HTTP server: 127.0.0.1:8081
+[2025-12-14 22:55:13.451] [INFO] New WebSocket session started
+[2025-12-14 22:55:13.451] [ERROR] WebSocket read error: Operation canceled
+[2025-12-14 22:55:24.434] [INFO] Shutdown signal received, stopping servers...
+[2025-12-14 22:55:24.435] [INFO] OCR Engine Server stopped
+[2025-12-14 22:55:58.731] [INFO] Starting OCR Engine Server...
+[2025-12-14 22:55:58.731] [INFO] Configuration loaded from: config.json
+[2025-12-14 22:55:58.731] [INFO] WebSocket server listening on 127.0.0.1:9000
+[2025-12-14 22:55:58.731] [INFO] HTTP server listening on 127.0.0.1:8081
+[2025-12-14 22:55:58.731] [INFO] Servers started on 16 threads
+[2025-12-14 22:55:58.731] [INFO] WebSocket server: 127.0.0.1:9000
+[2025-12-14 22:55:58.731] [INFO] HTTP server: 127.0.0.1:8081
+[2025-12-14 22:56:06.080] [INFO] New WebSocket session started
+[2025-12-14 22:56:06.092] [INFO] Image uploaded successfully: 1765749366_922141.jpg
+[2025-12-14 22:56:09.750] [INFO] File downloaded: 1765749366_922141.jpg
+[2025-12-14 22:56:11.584] [INFO] Shutdown signal received, stopping servers...
+[2025-12-14 22:56:11.585] [INFO] OCR Engine Server stopped
+[2025-12-14 23:01:15.239] [INFO] Starting OCR Engine Server...
+[2025-12-14 23:01:15.239] [INFO] Configuration loaded from: config.json
+[2025-12-14 23:01:15.239] [INFO] WebSocket server listening on 127.0.0.1:9000
+[2025-12-14 23:01:15.239] [INFO] HTTP server listening on 127.0.0.1:8081
+[2025-12-14 23:01:15.239] [INFO] Servers started on 16 threads
+[2025-12-14 23:01:15.239] [INFO] WebSocket server: 127.0.0.1:9000
+[2025-12-14 23:01:15.239] [INFO] HTTP server: 127.0.0.1:8081
+[2025-12-14 23:01:24.643] [INFO] New WebSocket session started
+[2025-12-14 23:01:24.653] [INFO] Image uploaded successfully: 1765749684_847981.jpg (ID: 1810)
+[2025-12-14 23:01:28.990] [INFO] Image accessed by ID: 1810 (1765749684_847981.jpg)
+[2025-12-14 23:01:30.984] [INFO] File downloaded: 1765749684_847981.jpg
+[2025-12-14 23:01:32.692] [INFO] Image deleted: 1810
+[2025-12-14 23:01:35.739] [INFO] Shutdown signal received, stopping servers...
+[2025-12-14 23:01:35.740] [INFO] OCR Engine Server stopped
+[2025-12-14 23:06:03.392] [INFO] Starting OCR Engine Server...
+[2025-12-14 23:06:03.393] [INFO] Configuration loaded from: config.json
+[2025-12-14 23:06:03.394] [INFO] WebSocket server listening on 127.0.0.1:9000
+[2025-12-14 23:06:03.394] [INFO] HTTP server listening on 127.0.0.1:8081
+[2025-12-14 23:06:03.394] [INFO] Servers started on 16 threads
+[2025-12-14 23:06:03.394] [INFO] WebSocket server: 127.0.0.1:9000
+[2025-12-14 23:06:03.394] [INFO] HTTP server: 127.0.0.1:8081
+[2025-12-14 23:06:54.617] [INFO] New WebSocket session started
+[2025-12-14 23:06:54.627] [INFO] Image dimensions: 736x1593
+[2025-12-14 23:06:54.627] [INFO] Resizing image from 736x1593 to 498x1080
+[2025-12-14 23:06:54.727] [INFO] Image uploaded successfully: 1765750014_384646.jpg (ID: 8339, Original: 736x1593, Final: 498x1080)
+[2025-12-14 23:06:59.155] [INFO] Image accessed by ID: 8339 (1765750014_384646.jpg)
+[2025-12-14 23:07:06.479] [INFO] Shutdown signal received, stopping servers...
+[2025-12-14 23:07:06.479] [INFO] OCR Engine Server stopped
+[2025-12-14 23:08:49.781] [INFO] Starting OCR Engine Server...
+[2025-12-14 23:08:49.781] [INFO] Configuration loaded from: config.json
+[2025-12-14 23:08:49.781] [INFO] WebSocket server listening on 127.0.0.1:9000
+[2025-12-14 23:08:49.781] [INFO] HTTP server listening on 127.0.0.1:8081
+[2025-12-14 23:08:49.781] [INFO] Servers started on 16 threads
+[2025-12-14 23:08:49.781] [INFO] WebSocket server: 127.0.0.1:9000
+[2025-12-14 23:08:49.781] [INFO] HTTP server: 127.0.0.1:8081
+[2025-12-14 23:08:58.324] [INFO] New WebSocket session started
+[2025-12-14 23:08:58.335] [INFO] Image dimensions: 736x1593
+[2025-12-14 23:08:58.335] [INFO] Resizing image from 736x1593 to 498x1080 (factor: 0.750000)
+[2025-12-14 23:08:58.426] [INFO] Image uploaded successfully: 1765750138_437607.jpg (ID: 4582, Original: 736x1593, Final: 498x1080)
+[2025-12-14 23:09:02.755] [INFO] Image accessed by ID: 4582 (1765750138_437607.jpg)
+[2025-12-14 23:09:04.786] [INFO] Shutdown signal received, stopping servers...
+[2025-12-14 23:09:04.786] [INFO] OCR Engine Server stopped
+[2025-12-14 23:30:58.929] [INFO] Starting OCR Engine Server...
+[2025-12-14 23:30:58.929] [INFO] Configuration loaded from: config.json
+[2025-12-14 23:30:58.929] [INFO] WebSocket server listening on 127.0.0.1:9000
+[2025-12-14 23:30:58.929] [INFO] HTTP server listening on 127.0.0.1:8081
+[2025-12-14 23:30:58.929] [INFO] Servers started on 16 threads
+[2025-12-14 23:30:58.929] [INFO] WebSocket server: 127.0.0.1:9000
+[2025-12-14 23:30:58.929] [INFO] HTTP server: 127.0.0.1:8081
+[2025-12-14 23:31:05.436] [INFO] New WebSocket session started
+[2025-12-14 23:31:05.446] [INFO] Image dimensions: 736x1593
+[2025-12-14 23:31:05.446] [INFO] Resizing image from 736x1593 to 498x1080 (factor: 0.750000)
+[2025-12-14 23:31:05.530] [INFO] Image uploaded successfully: 1765751465_790429.jpg (ID: 7041, Original: 736x1593, Final: 498x1080)
+[2025-12-14 23:31:05.530] [INFO] HTTP download links - By ID: http://127.0.0.1:8081/img/7041 | By filename: http://127.0.0.1:8081/download/1765751465_790429.jpg
+[2025-12-14 23:31:09.547] [INFO] Image accessed by ID: 7041 (1765751465_790429.jpg)
+[2025-12-14 23:31:15.284] [INFO] Shutdown signal received, stopping servers...
+[2025-12-14 23:31:15.284] [INFO] OCR Engine Server stopped
+[2025-12-14 23:32:17.083] [INFO] Starting OCR Engine Server...
+[2025-12-14 23:32:17.083] [INFO] Configuration loaded from: config.json
+[2025-12-14 23:32:17.083] [INFO] WebSocket server listening on 127.0.0.1:9000
+[2025-12-14 23:32:17.083] [INFO] HTTP server listening on 127.0.0.1:8081
+[2025-12-14 23:32:17.084] [INFO] Servers started on 16 threads
+[2025-12-14 23:32:17.084] [INFO] WebSocket server: 127.0.0.1:9000
+[2025-12-14 23:32:17.084] [INFO] HTTP server: 127.0.0.1:8081
+[2025-12-14 23:32:32.262] [INFO] Shutdown signal received, stopping servers...
+[2025-12-14 23:32:32.263] [INFO] OCR Engine Server stopped
+[2025-12-14 23:33:15.400] [INFO] Starting OCR Engine Server...
+[2025-12-14 23:33:15.400] [INFO] Configuration loaded from: config.json
+[2025-12-14 23:33:15.401] [INFO] WebSocket server listening on 127.0.0.1:9000
+[2025-12-14 23:33:15.401] [INFO] HTTP server listening on 127.0.0.1:8081
+[2025-12-14 23:33:15.401] [INFO] Servers started on 16 threads
+[2025-12-14 23:33:15.401] [INFO] WebSocket server: 127.0.0.1:9000
+[2025-12-14 23:33:15.401] [INFO] HTTP server: 127.0.0.1:8081
+[2025-12-14 23:33:15.401] [INFO] Found 3 images in storage:
+[2025-12-14 23:33:15.401] [INFO]   - 1765751465_790429.jpg (ID: 7041) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:33:15.401] [INFO]     Download links: http://127.0.0.1:8081/img/7041 | http://127.0.0.1:8081/download/1765751465_790429.jpg
+[2025-12-14 23:33:15.401] [INFO]   - 1765750138_437607.jpg (ID: 4582) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:33:15.401] [INFO]     Download links: http://127.0.0.1:8081/img/4582 | http://127.0.0.1:8081/download/1765750138_437607.jpg
+[2025-12-14 23:33:15.401] [INFO]   - 1765750014_384646.jpg (ID: 8339) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:33:15.401] [INFO]     Download links: http://127.0.0.1:8081/img/8339 | http://127.0.0.1:8081/download/1765750014_384646.jpg
+[2025-12-14 23:33:26.363] [INFO] Shutdown signal received, stopping servers...
+[2025-12-14 23:33:26.363] [INFO] OCR Engine Server stopped
+[2025-12-14 23:33:54.840] [INFO] Starting OCR Engine Server...
+[2025-12-14 23:33:54.840] [INFO] Configuration loaded from: config.json
+[2025-12-14 23:33:54.840] [INFO] WebSocket server listening on 127.0.0.1:9000
+[2025-12-14 23:33:54.840] [INFO] HTTP server listening on 127.0.0.1:8081
+[2025-12-14 23:33:54.840] [INFO] Servers started on 16 threads
+[2025-12-14 23:33:54.840] [INFO] WebSocket server: 127.0.0.1:9000
+[2025-12-14 23:33:54.840] [INFO] HTTP server: 127.0.0.1:8081
+[2025-12-14 23:33:54.841] [INFO] Found 3 images in storage:
+[2025-12-14 23:33:54.841] [INFO]   - 1765751465_790429.jpg (ID: 7041) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:33:54.841] [INFO]     Download links: http://127.0.0.1:8081/img/7041 | http://127.0.0.1:8081/download/1765751465_790429.jpg
+[2025-12-14 23:33:54.841] [INFO]   - 1765750138_437607.jpg (ID: 4582) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:33:54.841] [INFO]     Download links: http://127.0.0.1:8081/img/4582 | http://127.0.0.1:8081/download/1765750138_437607.jpg
+[2025-12-14 23:33:54.841] [INFO]   - 1765750014_384646.jpg (ID: 8339) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:33:54.841] [INFO]     Download links: http://127.0.0.1:8081/img/8339 | http://127.0.0.1:8081/download/1765750014_384646.jpg
+[2025-12-14 23:40:40.488] [INFO] Shutdown signal received, stopping servers...
+[2025-12-14 23:40:40.489] [INFO] OCR Engine Server stopped
+[2025-12-14 23:41:09.097] [INFO] Starting OCR Engine Server...
+[2025-12-14 23:41:09.097] [INFO] Configuration loaded from: config.json
+[2025-12-14 23:41:09.097] [INFO] WebSocket server listening on 127.0.0.1:9000
+[2025-12-14 23:41:09.097] [INFO] HTTP server listening on 127.0.0.1:8081
+[2025-12-14 23:41:09.098] [INFO] Servers started on 16 threads
+[2025-12-14 23:41:09.098] [INFO] WebSocket server: 127.0.0.1:9000
+[2025-12-14 23:41:09.098] [INFO] HTTP server: 127.0.0.1:8081
+[2025-12-14 23:41:09.098] [INFO] Found 3 images in storage:
+[2025-12-14 23:41:09.098] [INFO]   - 1765751465_790429.jpg (ID: 7041) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:41:09.098] [INFO]     Download links: http://127.0.0.1:8081/img/7041 | http://127.0.0.1:8081/download/1765751465_790429.jpg
+[2025-12-14 23:41:09.098] [INFO]   - 1765750138_437607.jpg (ID: 4582) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:41:09.098] [INFO]     Download links: http://127.0.0.1:8081/img/4582 | http://127.0.0.1:8081/download/1765750138_437607.jpg
+[2025-12-14 23:41:09.098] [INFO]   - 1765750014_384646.jpg (ID: 8339) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:41:09.098] [INFO]     Download links: http://127.0.0.1:8081/img/8339 | http://127.0.0.1:8081/download/1765750014_384646.jpg
+[2025-12-14 23:41:19.095] [INFO] Shutdown signal received, stopping servers...
+[2025-12-14 23:41:19.096] [INFO] OCR Engine Server stopped
+[2025-12-14 23:41:44.827] [INFO] Starting OCR Engine Server...
+[2025-12-14 23:41:44.827] [INFO] Configuration loaded from: config.json
+[2025-12-14 23:41:44.827] [INFO] Found 3 images in storage:
+[2025-12-14 23:41:44.827] [INFO]   - 1765751465_790429.jpg (ID: 7041) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:41:44.827] [INFO]     Download links: http://127.0.0.1:8081/img/7041 | http://127.0.0.1:8081/download/1765751465_790429.jpg
+[2025-12-14 23:41:44.827] [INFO]   - 1765750138_437607.jpg (ID: 4582) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:41:44.827] [INFO]     Download links: http://127.0.0.1:8081/img/4582 | http://127.0.0.1:8081/download/1765750138_437607.jpg
+[2025-12-14 23:41:44.827] [INFO]   - 1765750014_384646.jpg (ID: 8339) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:41:44.827] [INFO]     Download links: http://127.0.0.1:8081/img/8339 | http://127.0.0.1:8081/download/1765750014_384646.jpg
+[2025-12-14 23:41:44.827] [INFO] WebSocket server listening on 127.0.0.1:9000
+[2025-12-14 23:41:44.827] [INFO] HTTP server listening on 127.0.0.1:8081
+[2025-12-14 23:41:44.827] [INFO] Servers started on 16 threads
+[2025-12-14 23:41:44.827] [INFO] WebSocket server: 127.0.0.1:9000
+[2025-12-14 23:41:44.827] [INFO] HTTP server: 127.0.0.1:8081
+[2025-12-14 23:41:54.826] [INFO] Shutdown signal received, stopping servers...
+[2025-12-14 23:41:54.826] [INFO] OCR Engine Server stopped
+[2025-12-14 23:42:11.043] [INFO] Starting OCR Engine Server...
+[2025-12-14 23:42:11.043] [INFO] Configuration loaded from: config.json
+[2025-12-14 23:42:11.043] [INFO] Found 3 images in storage:
+[2025-12-14 23:42:11.043] [INFO]   - 1765751465_790429.jpg (ID: 7041) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:42:11.043] [INFO]     Download links: http://127.0.0.1:8081/img/7041 | http://127.0.0.1:8081/download/1765751465_790429.jpg
+[2025-12-14 23:42:11.043] [INFO]   - 1765750138_437607.jpg (ID: 4582) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:42:11.043] [INFO]     Download links: http://127.0.0.1:8081/img/4582 | http://127.0.0.1:8081/download/1765750138_437607.jpg
+[2025-12-14 23:42:11.043] [INFO]   - 1765750014_384646.jpg (ID: 8339) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:42:11.043] [INFO]     Download links: http://127.0.0.1:8081/img/8339 | http://127.0.0.1:8081/download/1765750014_384646.jpg
+[2025-12-14 23:42:11.043] [INFO] WebSocket server listening on 127.0.0.1:9000
+[2025-12-14 23:42:11.043] [INFO] HTTP server listening on 127.0.0.1:8081
+[2025-12-14 23:42:11.043] [INFO] Servers started on 16 threads
+[2025-12-14 23:42:11.043] [INFO] WebSocket server: 127.0.0.1:9000
+[2025-12-14 23:42:11.043] [INFO] HTTP server: 127.0.0.1:8081
+[2025-12-14 23:42:21.041] [INFO] Shutdown signal received, stopping servers...
+[2025-12-14 23:42:21.042] [INFO] OCR Engine Server stopped
+[2025-12-14 23:42:32.771] [INFO] Starting OCR Engine Server...
+[2025-12-14 23:42:32.771] [INFO] Configuration loaded from: config.json
+[2025-12-14 23:42:32.771] [INFO] Found 3 images in storage:
+[2025-12-14 23:42:32.771] [INFO]   - 1765751465_790429.jpg (ID: 7041) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:42:32.771] [INFO]     Download links: http://127.0.0.1:8081/img/7041 | http://127.0.0.1:8081/download/1765751465_790429.jpg
+[2025-12-14 23:42:32.771] [INFO]   - 1765750138_437607.jpg (ID: 4582) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:42:32.771] [INFO]     Download links: http://127.0.0.1:8081/img/4582 | http://127.0.0.1:8081/download/1765750138_437607.jpg
+[2025-12-14 23:42:32.771] [INFO]   - 1765750014_384646.jpg (ID: 8339) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:42:32.771] [INFO]     Download links: http://127.0.0.1:8081/img/8339 | http://127.0.0.1:8081/download/1765750014_384646.jpg
+[2025-12-14 23:42:32.771] [INFO] WebSocket server listening on 127.0.0.1:9000
+[2025-12-14 23:42:32.771] [INFO] HTTP server listening on 127.0.0.1:8081
+[2025-12-14 23:42:32.771] [INFO] Servers started on 16 threads
+[2025-12-14 23:42:32.771] [INFO] WebSocket server: 127.0.0.1:9000
+[2025-12-14 23:42:32.771] [INFO] HTTP server: 127.0.0.1:8081
+[2025-12-14 23:42:38.654] [INFO] Shutdown signal received, stopping servers...
+[2025-12-14 23:42:38.655] [INFO] OCR Engine Server stopped
+[2025-12-14 23:44:35.757] [INFO] Starting OCR Engine Server...
+[2025-12-14 23:44:35.757] [INFO] Configuration loaded from: config.json
+[2025-12-14 23:44:35.758] [INFO] Found 3 images in storage:
+[2025-12-14 23:44:35.758] [INFO]   - 1765751465_790429.jpg (ID: 7041) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:44:35.758] [INFO]     Download links: http://127.0.0.1:8081/img/7041 | http://127.0.0.1:8081/download/1765751465_790429.jpg
+[2025-12-14 23:44:35.758] [INFO]   - 1765750138_437607.jpg (ID: 4582) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:44:35.758] [INFO]     Download links: http://127.0.0.1:8081/img/4582 | http://127.0.0.1:8081/download/1765750138_437607.jpg
+[2025-12-14 23:44:35.758] [INFO]   - 1765750014_384646.jpg (ID: 8339) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:44:35.758] [INFO]     Download links: http://127.0.0.1:8081/img/8339 | http://127.0.0.1:8081/download/1765750014_384646.jpg
+[2025-12-14 23:44:35.759] [INFO] WebSocket server listening on 127.0.0.1:9000
+[2025-12-14 23:44:35.759] [INFO] HTTP server listening on 127.0.0.1:8081
+[2025-12-14 23:44:35.759] [INFO] Servers started on 16 threads
+[2025-12-14 23:44:35.759] [INFO] WebSocket server: 127.0.0.1:9000
+[2025-12-14 23:44:35.759] [INFO] HTTP server: 127.0.0.1:8081
+[2025-12-14 23:44:37.125] [INFO] Shutdown signal received, stopping servers...
+[2025-12-14 23:44:37.125] [INFO] OCR Engine Server stopped
+[2025-12-14 23:44:40.318] [INFO] Starting OCR Engine Server...
+[2025-12-14 23:44:40.318] [INFO] Configuration loaded from: config.json
+[2025-12-14 23:44:40.319] [INFO] Found 3 images in storage:
+[2025-12-14 23:44:40.319] [INFO]   - 1765751465_790429.jpg (ID: 7041) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:44:40.319] [INFO]     Download links: http://127.0.0.1:8081/img/7041 | http://127.0.0.1:8081/download/1765751465_790429.jpg
+[2025-12-14 23:44:40.319] [INFO]   - 1765750138_437607.jpg (ID: 4582) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:44:40.319] [INFO]     Download links: http://127.0.0.1:8081/img/4582 | http://127.0.0.1:8081/download/1765750138_437607.jpg
+[2025-12-14 23:44:40.319] [INFO]   - 1765750014_384646.jpg (ID: 8339) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:44:40.319] [INFO]     Download links: http://127.0.0.1:8081/img/8339 | http://127.0.0.1:8081/download/1765750014_384646.jpg
+[2025-12-14 23:44:40.319] [INFO] WebSocket server listening on 127.0.0.1:9000
+[2025-12-14 23:44:40.319] [INFO] HTTP server listening on 127.0.0.1:8081
+[2025-12-14 23:44:40.319] [INFO] Servers started on 16 threads
+[2025-12-14 23:44:40.319] [INFO] WebSocket server: 127.0.0.1:9000
+[2025-12-14 23:44:40.319] [INFO] HTTP server: 127.0.0.1:8081
+[2025-12-14 23:44:41.384] [INFO] Shutdown signal received, stopping servers...
+[2025-12-14 23:44:41.385] [INFO] OCR Engine Server stopped
+[2025-12-14 23:58:59.968] [INFO] Starting OCR Engine Server...
+[2025-12-14 23:58:59.968] [INFO] Configuration loaded from: config.json
+[2025-12-14 23:58:59.968] [INFO] Found 3 images in storage:
+[2025-12-14 23:58:59.968] [INFO]   - 1765751465_790429.jpg (ID: 7041) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:58:59.968] [INFO]     Download links: http://127.0.0.1:8081/img/7041 | http://127.0.0.1:8081/download/1765751465_790429.jpg
+[2025-12-14 23:58:59.968] [INFO]   - 1765750138_437607.jpg (ID: 4582) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:58:59.968] [INFO]     Download links: http://127.0.0.1:8081/img/4582 | http://127.0.0.1:8081/download/1765750138_437607.jpg
+[2025-12-14 23:58:59.968] [INFO]   - 1765750014_384646.jpg (ID: 8339) (resized from 736x1593 to 498x1080)
+[2025-12-14 23:58:59.968] [INFO]     Download links: http://127.0.0.1:8081/img/8339 | http://127.0.0.1:8081/download/1765750014_384646.jpg
+[2025-12-14 23:58:59.968] [INFO] WebSocket server listening on 127.0.0.1:9000
+[2025-12-14 23:58:59.969] [INFO] HTTP server listening on 127.0.0.1:8081
+[2025-12-14 23:58:59.969] [INFO] Servers started on 16 threads
+[2025-12-14 23:58:59.969] [INFO] WebSocket server: 127.0.0.1:9000
+[2025-12-14 23:58:59.969] [INFO] HTTP server: 127.0.0.1:8081
+[2025-12-14 23:59:06.446] [INFO] New WebSocket session started
+[2025-12-14 23:59:06.498] [INFO] Image dimensions: 498x1080
+[2025-12-14 23:59:06.498] [INFO] Image within resolution limits, no resizing needed
+[2025-12-14 23:59:06.499] [INFO] Image uploaded successfully: 1765753146_145602.jpg (ID: 2541, Original: 498x1080, Final: 498x1080)
+[2025-12-14 23:59:06.499] [INFO] HTTP download links - By ID: http://127.0.0.1:8081/img/2541 | By filename: http://127.0.0.1:8081/download/1765753146_145602.jpg
+[2025-12-14 23:59:13.523] [INFO] Shutdown signal received, stopping servers...
+[2025-12-14 23:59:13.524] [INFO] OCR Engine Server stopped
+[2025-12-15 00:00:41.292] [INFO] Starting OCR Engine Server...
+[2025-12-15 00:00:41.292] [INFO] Configuration loaded from: config.json
+[2025-12-15 00:00:41.293] [INFO] Found 4 images in storage:
+[2025-12-15 00:00:41.293] [INFO]   - 1765753146_145602.jpg (ID: 2541) (original size 498x1080)
+[2025-12-15 00:00:41.293] [INFO]     Download links: http://127.0.0.1:8081/img/2541 | http://127.0.0.1:8081/download/1765753146_145602.jpg
+[2025-12-15 00:00:41.293] [INFO]   - 1765751465_790429.jpg (ID: 7041) (resized from 736x1593 to 498x1080)
+[2025-12-15 00:00:41.293] [INFO]     Download links: http://127.0.0.1:8081/img/7041 | http://127.0.0.1:8081/download/1765751465_790429.jpg
+[2025-12-15 00:00:41.293] [INFO]   - 1765750138_437607.jpg (ID: 4582) (resized from 736x1593 to 498x1080)
+[2025-12-15 00:00:41.293] [INFO]     Download links: http://127.0.0.1:8081/img/4582 | http://127.0.0.1:8081/download/1765750138_437607.jpg
+[2025-12-15 00:00:41.293] [INFO]   - 1765750014_384646.jpg (ID: 8339) (resized from 736x1593 to 498x1080)
+[2025-12-15 00:00:41.293] [INFO]     Download links: http://127.0.0.1:8081/img/8339 | http://127.0.0.1:8081/download/1765750014_384646.jpg
+[2025-12-15 00:00:41.293] [INFO] WebSocket server listening on 127.0.0.1:9000
+[2025-12-15 00:00:41.293] [INFO] HTTP server listening on 127.0.0.1:8081
+[2025-12-15 00:00:41.293] [INFO] Servers started on 16 threads
+[2025-12-15 00:00:41.293] [INFO] WebSocket server: 127.0.0.1:9000
+[2025-12-15 00:00:41.293] [INFO] HTTP server: 127.0.0.1:8081
+[2025-12-15 00:01:05.478] [INFO] Shutdown signal received, stopping servers...
+[2025-12-15 00:01:05.479] [INFO] OCR Engine Server stopped
+[2025-12-15 00:01:56.858] [INFO] Starting OCR Engine Server...
+[2025-12-15 00:01:56.859] [INFO] Configuration loaded from: config/server.json
+[2025-12-15 00:01:56.859] [INFO] Found 4 images in storage:
+[2025-12-15 00:01:56.859] [INFO]   - 1765753146_145602.jpg (ID: 2541) (original size 498x1080)
+[2025-12-15 00:01:56.859] [INFO]     Download links: http://127.0.0.1:8081/img/2541 | http://127.0.0.1:8081/download/1765753146_145602.jpg
+[2025-12-15 00:01:56.859] [INFO]   - 1765751465_790429.jpg (ID: 7041) (resized from 736x1593 to 498x1080)
+[2025-12-15 00:01:56.859] [INFO]     Download links: http://127.0.0.1:8081/img/7041 | http://127.0.0.1:8081/download/1765751465_790429.jpg
+[2025-12-15 00:01:56.859] [INFO]   - 1765750138_437607.jpg (ID: 4582) (resized from 736x1593 to 498x1080)
+[2025-12-15 00:01:56.859] [INFO]     Download links: http://127.0.0.1:8081/img/4582 | http://127.0.0.1:8081/download/1765750138_437607.jpg
+[2025-12-15 00:01:56.859] [INFO]   - 1765750014_384646.jpg (ID: 8339) (resized from 736x1593 to 498x1080)
+[2025-12-15 00:01:56.859] [INFO]     Download links: http://127.0.0.1:8081/img/8339 | http://127.0.0.1:8081/download/1765750014_384646.jpg
+[2025-12-15 00:01:56.859] [INFO] WebSocket server listening on 127.0.0.1:9000
+[2025-12-15 00:01:56.859] [INFO] HTTP server listening on 127.0.0.1:8081
+[2025-12-15 00:01:56.859] [INFO] Servers started on 16 threads
+[2025-12-15 00:01:56.859] [INFO] WebSocket server: 127.0.0.1:9000
+[2025-12-15 00:01:56.859] [INFO] HTTP server: 127.0.0.1:8081
+[2025-12-15 00:02:02.219] [INFO] New WebSocket session started
+[2025-12-15 00:02:02.231] [INFO] Image dimensions: 498x1080
+[2025-12-15 00:02:02.231] [INFO] Image within resolution limits, no resizing needed
+[2025-12-15 00:02:02.231] [INFO] Image uploaded successfully: 1765753322_705676.jpg (ID: 6646, Original: 498x1080, Final: 498x1080)
+[2025-12-15 00:02:02.231] [INFO] HTTP download links - By ID: http://127.0.0.1:8081/img/6646 | By filename: http://127.0.0.1:8081/download/1765753322_705676.jpg
+[2025-12-15 00:02:04.999] [INFO] Shutdown signal received, stopping servers...
+[2025-12-15 00:02:05.000] [INFO] OCR Engine Server stopped
+[2025-12-15 00:02:45.262] [INFO] Starting OCR Engine Server...
+[2025-12-15 00:02:45.262] [INFO] Configuration loaded from: config/server.json
+[2025-12-15 00:02:45.262] [INFO] Found 5 images in storage:
+[2025-12-15 00:02:45.262] [INFO]   - 1765753322_705676.jpg (ID: 6646) (original size 498x1080)
+[2025-12-15 00:02:45.262] [INFO]     Download links: http://127.0.0.1:8081/img/6646 | http://127.0.0.1:8081/download/1765753322_705676.jpg
+[2025-12-15 00:02:45.262] [INFO]   - 1765753146_145602.jpg (ID: 2541) (original size 498x1080)
+[2025-12-15 00:02:45.263] [INFO]     Download links: http://127.0.0.1:8081/img/2541 | http://127.0.0.1:8081/download/1765753146_145602.jpg
+[2025-12-15 00:02:45.263] [INFO]   - 1765751465_790429.jpg (ID: 7041) (resized from 736x1593 to 498x1080)
+[2025-12-15 00:02:45.263] [INFO]     Download links: http://127.0.0.1:8081/img/7041 | http://127.0.0.1:8081/download/1765751465_790429.jpg
+[2025-12-15 00:02:45.263] [INFO]   - 1765750138_437607.jpg (ID: 4582) (resized from 736x1593 to 498x1080)
+[2025-12-15 00:02:45.263] [INFO]     Download links: http://127.0.0.1:8081/img/4582 | http://127.0.0.1:8081/download/1765750138_437607.jpg
+[2025-12-15 00:02:45.263] [INFO]   - 1765750014_384646.jpg (ID: 8339) (resized from 736x1593 to 498x1080)
+[2025-12-15 00:02:45.263] [INFO]     Download links: http://127.0.0.1:8081/img/8339 | http://127.0.0.1:8081/download/1765750014_384646.jpg
+[2025-12-15 00:02:45.263] [INFO] WebSocket server listening on 127.0.0.1:9000
+[2025-12-15 00:02:45.263] [INFO] HTTP server listening on 127.0.0.1:8081
+[2025-12-15 00:02:45.263] [INFO] Servers started on 16 threads
+[2025-12-15 00:02:45.263] [INFO] WebSocket server: 127.0.0.1:9000
+[2025-12-15 00:02:45.263] [INFO] HTTP server: 127.0.0.1:8081
+[2025-12-15 00:03:08.680] [INFO] New WebSocket session started
+[2025-12-15 00:03:08.693] [INFO] Image dimensions: 593x653
+[2025-12-15 00:03:08.693] [INFO] Image within resolution limits, no resizing needed
+[2025-12-15 00:03:08.693] [INFO] Image uploaded successfully: 1765753388_573298.png (ID: 8593, Original: 593x653, Final: 593x653)
+[2025-12-15 00:03:08.693] [INFO] HTTP download links - By ID: http://127.0.0.1:8081/img/8593 | By filename: http://127.0.0.1:8081/download/1765753388_573298.png
+[2025-12-15 00:03:23.219] [INFO] New WebSocket session started
+[2025-12-15 00:03:23.219] [ERROR] WebSocket accept error: The WebSocket handshake Connection field is missing
+[2025-12-15 00:04:00.678] [INFO] New WebSocket session started
+[2025-12-15 00:04:00.678] [ERROR] WebSocket accept error: The WebSocket handshake Connection field is missing
+[2025-12-15 00:04:29.690] [INFO] New WebSocket session started
+[2025-12-15 00:04:29.706] [INFO] Image dimensions: 593x653
+[2025-12-15 00:04:29.706] [INFO] Image within resolution limits, no resizing needed
+[2025-12-15 00:04:29.707] [INFO] Image uploaded successfully: 1765753469_441618.png (ID: 2914, Original: 593x653, Final: 593x653)
+[2025-12-15 00:04:29.707] [INFO] HTTP download links - By ID: http://127.0.0.1:8081/img/2914 | By filename: http://127.0.0.1:8081/download/1765753469_441618.png
+[2025-12-15 00:05:17.080] [INFO] Image accessed by ID: 2914 (1765753469_441618.png)
+[2025-12-15 00:06:02.213] [INFO] File downloaded: 1765753469_441618.png
